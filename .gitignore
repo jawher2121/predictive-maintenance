@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env*
+*.pyc
+*.db*
+mlruns/
+mlartifacts/
+models/
+*.joblib
+data/
+adult.data
+machine_data.csv
+gabes-rolling.json
